@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "holisticbuild"
+version = "0.1.0"
+description = "Facade-conditioned floor plan generation and 3D building assembly"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24", "Pillow>=10", "scipy>=1.11", "opencv-python-headless>=4.8",
+    "trimesh>=4.4", "shapely>=2", "mapbox-earcut>=1.0", "plyfile>=1.0"
+]
+
+[project.optional-dependencies]
+model = ["torch>=2.5", "torchvision>=0.20"]
+facade = ["transformers>=4.51.3,<5", "pyrender==0.1.45", "huggingface-hub", "numpy<2"]
+metrics = ["torchmetrics[image]>=1.4", "torch-fidelity>=0.3"]
+
+[project.scripts]
+holisticbuild = "holisticbuild.__main__:main"
+
+[tool.setuptools]
+packages = ["holisticbuild"]

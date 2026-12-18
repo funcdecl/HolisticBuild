@@ -1,0 +1,102 @@
+[
+  {
+    "figure": "04a",
+    "facade": "inputs/house_s3.png",
+    "shell": "output_1f/house_s3/sample.glb",
+    "masks": "output_mask_window/house_s3",
+    "cuts": [-0.15],
+    "levels": [-0.25,0],
+    "plans": ["output_test/house_s3/gt/slice_y-0.25.structMesh.ply"],
+    "segments": [[[78,243,113,243],[66,12,94,12],[160,12,189,12],[32,52,32,87],[32,154,32,185],[223,52,223,88],[223,152,223,185],[154,213,180,213]]]
+  },
+  {
+    "figure": "04b",
+    "facade": "input_s11/Gemini_Generated_Image_mdgnrcmdgnrcmdgn.png",
+    "shell": "output_s11/house_s11_2/sample.glb",
+    "masks": "output_mask_window_s11/house_s11_2",
+    "cuts": [-0.1],
+    "levels": [-0.19,-0.04],
+    "plans": ["output_mask_window_s11/house_s11_2_final/gt/slice_y-0.10.structMesh.ply"],
+    "segments": [[[101,40,128,40],[31,55,59,55],[135,53,165,53],[190,39,217,39],[37,214,64,214],[111,207,145,207],[197,214,218,214]]]
+  },
+  {
+    "figure": "04c",
+    "facade": "input_s10/Gemini_Generated_Image_egerqvegerqveger.png",
+    "shell": "output_s10/house_s10_2/sample.glb",
+    "masks": "output_mask_window_s10/house_s10_2",
+    "cuts": [-0.1],
+    "levels": [-0.19,0.06],
+    "plans": ["output_mask_window_s10/house_s10_2_final/gt/slice_y-0.10.structMesh.ply"],
+    "segments": [[[233,98,233,123],[14,39,14,72],[14,115,14,141],[14,183,14,216],[87,12,133,12],[93,243,127,243],[191,191,191,224],[191,36,191,61]]]
+  },
+  {
+    "figure": "04d",
+    "facade": "input_s13/Gemini_Generated_Image_3xt1sf3xt1sf3xt1.png",
+    "shell": "output_s13/house_s13_01/sample.glb",
+    "masks": "output_mask_window_s13/house_s13_01",
+    "cuts": [-0.1],
+    "levels": [-0.2,0.05],
+    "plans": ["output_mask_window_s13/house_s13_01_final/slice_y-0.20.structMesh.ply"],
+    "segments": [[[100,12,136,12],[52,27,73,27],[175,27,198,27],[25,108,25,132],[230,107,230,132],[64,243,79,243],[119,243,137,243],[176,243,197,243]]]
+  },
+  {
+    "figure": "05a",
+    "facade": "input_s15/Gemini_Generated_Image_3vr75p3vr75p3vr7.png",
+    "shell": "output_s15/house_s15_1/sample.glb",
+    "masks": "output_mask_window_s15/house_s15_1",
+    "cuts": [-0.15,0],
+    "levels": [-0.28,-0.06,0.17],
+    "plans": ["output_mask_window_s15/house_s15_1_final/slice_y-0.05.structMesh.ply","output_mask_window_s15/house_s15_1_final/slice_y-0.28.structMesh.ply"],
+    "segments": [[[220,105,220,131],[191,49,191,71],[192,184,192,205],[146,227,170,227],[135,27,162,27]],[[222,104,222,126],[189,51,189,70],[188,186,188,201],[150,227,169,227],[138,27,161,27]]]
+  },
+  {
+    "figure": "05b",
+    "facade": "input_s15/Gemini_Generated_Image_d9hytod9hytod9hy.png",
+    "shell": "output_s15/house_s15_3/sample.glb",
+    "masks": "output_mask_window_s15/house_s15_3",
+    "cuts": [-0.15,0],
+    "levels": [-0.35,-0.05,0.22],
+    "plans": ["output_mask_window_s15/house_s15_3_final/slice_y-0.05.structMesh.ply","trace"],
+    "segments": [[[230,143,230,168],[227,50,227,66],[227,94,227,113],[26,47,26,68],[26,106,26,127],[26,154,26,180],[52,23,75,23],[111,13,143,13],[180,23,209,23],[44,241,65,241],[112,241,140,241],[180,210,205,210]],[[227,57,227,74],[227,159,227,179],[26,52,26,76],[26,159,26,181],[111,13,137,13],[45,241,70,241],[109,241,133,241]]]
+  },
+  {
+    "figure": "06a",
+    "facade": "input_s18/ChatGPT Image May 18, 2026, 11_02_26 PM.png",
+    "shell": "output_s18/house_s18_2/sample.glb",
+    "masks": "output_mask_window_s18/house_s18_2",
+    "cuts": [-0.3,-0.1,0.15],
+    "levels": [-0.48,-0.19,0.02,0.24],
+    "plans": ["output_mask_window_s18/house_s18_2_final/slice_y-0.19.structMesh.ply","output_mask_window_s18/house_s18_2_final/slice_y0.02.structMesh.ply","output_mask_window_s18/house_s18_2_final/slice_y0.30.structMesh.ply"],
+    "segments": [[[221,117,221,143],[36,52,36,91],[35,164,35,202],[62,14,92,14],[158,14,188,14],[220,48,220,91],[219,166,219,204],[56,242,90,242],[162,242,190,242]],[[35,54,35,93],[35,164,35,201],[61,14,98,14],[164,14,191,14],[219,49,219,88],[219,164,219,205],[56,242,89,242],[162,242,190,242]],[[35,54,35,93],[35,164,35,201],[61,14,98,14],[164,14,191,14],[219,49,219,88],[219,164,219,205],[56,242,89,242],[162,242,190,242]]]
+  },
+  {
+    "figure": "06b",
+    "facade": "input_s8/Gemini_Generated_Image_9ccwck9ccwck9ccw.png",
+    "shell": "output_s8/house_s8_1/sample.glb",
+    "masks": "output_mask_window_s8/house_s8_1",
+    "cuts": [-0.25,0,0.2],
+    "levels": [-0.39,-0.15,0.07,0.22],
+    "plans": ["output_mask_window_s8/house_s8_1_final/3层楼样本/1层gt/slice_y-0.25.structMesh.ply","output_mask_window_s8/house_s8_1_final/3层楼样本/2层gt/slice_y0.00.structMesh.ply","output_mask_window_s8/house_s8_1_final/3层楼样本/3层gt/slice_y0.20.structMesh.ply"],
+    "segments": [[[81,217,103,217],[52,15,97,15],[159,17,204,17],[165,237,207,237]],[[48,15,104,15],[157,16,202,16],[18,87,18,120],[42,238,101,238],[169,239,212,239]],[[49,14,105,14],[155,15,205,15],[20,86,20,127],[48,197,102,197],[171,237,210,237]]]
+  },
+  {
+    "figure": "08",
+    "facade": "input_2f/house_s9.png",
+    "shell": "output_s9/house_s9/sample.glb",
+    "masks": "output_mask_window_s9/house_s9",
+    "cuts": [-0.2,0.05],
+    "levels": [-0.35,-0.05,0.2],
+    "plans": ["output_mask_window_s9/house_s9_final/1层gt/slice_y-0.20.structMesh.ply","output_mask_window_s9/house_s9_final/2层gt/slice_y0.05.structMesh.ply"],
+    "segments": [[[190,237,208,237],[164,17,184,17],[61,31,79,31],[108,236,124,236],[28,97,28,119]],[[160,17,181,17],[27,98,27,118],[104,237,121,237]]]
+  },
+  {
+    "figure": "10",
+    "facade": "input_s12/Gemini_Generated_Image_yk73tsyk73tsyk73.png",
+    "shell": "output_s12/house_s12_03/sample.glb",
+    "masks": "output_mask_window_s12/house_s12_03",
+    "cuts": [-0.15,0.15],
+    "levels": [-0.3,-0.05,0.2],
+    "plans": ["fail_case_gt.ply","fail_case_gt.ply"],
+    "segments": [[[233,100,233,146],[32,24,65,24],[101,25,155,25],[18,140,18,167],[32,229,76,229],[101,229,139,229],[153,229,184,229]],[[37,35,68,35],[83,35,114,35],[136,56,136,96],[35,225,68,225],[83,225,115,225]]]
+  }
+]
