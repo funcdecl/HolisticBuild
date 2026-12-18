@@ -1,0 +1,90 @@
+[
+  {
+    "id": "fig04a",
+    "floors": 1,
+    "path": "fig04a/building.json",
+    "reference": [
+      "mesh_projection"
+    ]
+  },
+  {
+    "id": "fig04b",
+    "floors": 1,
+    "path": "fig04b/building.json",
+    "reference": [
+      "mesh_projection"
+    ]
+  },
+  {
+    "id": "fig04c",
+    "floors": 1,
+    "path": "fig04c/building.json",
+    "reference": [
+      "mesh_projection"
+    ]
+  },
+  {
+    "id": "fig04d",
+    "floors": 1,
+    "path": "fig04d/building.json",
+    "reference": [
+      "mesh_projection"
+    ]
+  },
+  {
+    "id": "fig05a",
+    "floors": 2,
+    "path": "fig05a/building.json",
+    "reference": [
+      "mesh_projection",
+      "mesh_projection"
+    ]
+  },
+  {
+    "id": "fig05b",
+    "floors": 2,
+    "path": "fig05b/building.json",
+    "reference": [
+      "mesh_projection",
+      "figure_trace"
+    ]
+  },
+  {
+    "id": "fig06a",
+    "floors": 3,
+    "path": "fig06a/building.json",
+    "reference": [
+      "mesh_projection",
+      "mesh_projection",
+      "mesh_projection"
+    ]
+  },
+  {
+    "id": "fig06b",
+    "floors": 3,
+    "path": "fig06b/building.json",
+    "reference": [
+      "mesh_projection",
+      "mesh_projection",
+      "mesh_projection"
+    ]
+  },
+  {
+    "id": "fig08",
+    "floors": 2,
+    "path": "fig08/building.json",
+    "reference": [
+      "mesh_projection",
+      "mesh_projection"
+    ]
+  },
+  {
+    "id": "fig10",
+    "floors": 2,
+    "path": "fig10/building.json",
+    "reference": [
+      "mesh_projection",
+      "mesh_projection"
+    ]
+  }
+]
